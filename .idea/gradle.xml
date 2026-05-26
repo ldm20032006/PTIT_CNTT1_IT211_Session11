@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session11/b1" />
+        <option name="gradleJvm" value="openjdk-26 (2)" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session11/b1" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session11/b2" />
+        <option name="gradleJvm" value="openjdk-26 (2)" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session11/b2" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session11/b3" />
+        <option name="gradleJvm" value="openjdk-26 (2)" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session11/b3" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session11/b4" />
+        <option name="gradleJvm" value="openjdk-26 (2)" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session11/b4" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session11/b5" />
+        <option name="gradleJvm" value="openjdk-26 (2)" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session11/b5" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
